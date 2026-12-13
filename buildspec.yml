@@ -1,0 +1,32 @@
+
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "Preparing build environment..."
+      - echo "Checking required files..."
+
+  pre_build:
+    commands:
+      - echo "Preparing Food Service Website..."
+
+  build:
+    commands:
+      - echo "Validating website files..."
+      - test -f index.html
+      - test -f style.css
+      - test -f script.js
+      - test -f assets/burger.jpg
+      - test -f assets/pizza.jpg
+      - test -f assets/biryani.jpg
+      - echo "All required files are available."
+
+  post_build:
+    commands:
+      - echo "Food Service Website build completed successfully."
+
+artifacts:
+  files:
+    - '**/*'
+  discard-paths: no
