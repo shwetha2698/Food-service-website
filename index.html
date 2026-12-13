@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Hub | Fresh Food Delivered</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>Foodie Hub</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Delicious Food, Delivered Fresh!</h1>
+    <p>Enjoy your favourite meals prepared with love.</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Our Popular Dishes</h2>
+
+    <div class="food-container">
+
+        <div class="food-card">
+            <img src="assets/burger.jpg" alt="Burger">
+            <h3>Classic Burger</h3>
+            <p>Fresh and delicious burger.</p>
+            <h4>₹149</h4>
+            <button onclick="orderFood('Classic Burger')">
+                Order Now
+            </button>
+        </div>
+
+        <div class="food-card">
+            <img src="assets/pizza.jpg" alt="Pizza">
+            <h3>Cheese Pizza</h3>
+            <p>Loaded with cheese and toppings.</p>
+            <h4>₹249</h4>
+            <button onclick="orderFood('Cheese Pizza')">
+                Order Now
+            </button>
+        </div>
+
+        <div class="food-card">
+            <img src="assets/biryani.jpg" alt="Biryani">
+            <h3>Veg Biryani</h3>
+            <p>Fresh aromatic vegetable biryani.</p>
+            <h4>₹179</h4>
+            <button onclick="orderFood('Veg Biryani')">
+                Order Now
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Foodie Hub</h2>
+    <p>
+        We serve fresh, delicious and quality food.
+        Our goal is to make every meal special.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@foodiehub.example</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 Foodie Hub. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
